@@ -54,8 +54,8 @@ class LoginActivity : BaseActivity<UserViewModel, ActivityLoginBinding>() {
                 // 请求成功，保存用户信息
                 UserManager.saveUser(it)
             }
-            onError {
-                // 请求失败，可不写，不写则走框架默认错误逻辑
+            onError { //选传
+                // 请求失败，该方法可不写，不写则走框架默认错误逻辑
             }
         }
     }
