@@ -57,12 +57,12 @@
 - 背压处理和性能优化
 - SharedFlow 配置详解
 
-### 5. [LiveData vs Flow 选择指南](https://github.com/hegaojian/JetpackMvvm/wiki/4.%E5%9F%BA%E4%BA%8EFlow%E7%9A%84%E8%AF%B7%E6%B1%82%E5%B0%81%E8%A3%85#15-livedata%E4%B8%8Eflow%E4%BD%BF%E7%94%A8%E5%AF%B9%E6%AF%94)
+### 5. [LiveData vs Flow 选择指南](https://github.com/hegaojian/JetpackMvvm/wiki/5.Livedata%E4%B8%8EFlow%E4%BD%BF%E7%94%A8%E5%AF%B9%E6%AF%94)
 - 两种方案对比分析
 - 不同场景下的选择建议
 - 混合使用策略
 - 迁移路径指南
-### 6. [常用功能封装](https://github.com/hegaojian/JetpackMvvm/wiki/5.%E5%B8%B8%E7%94%A8%E5%8A%9F%E8%83%BD%E5%B0%81%E8%A3%85)
+### 6. [常用功能封装](https://github.com/hegaojian/JetpackMvvm/wiki/6.%E5%B8%B8%E7%94%A8%E5%8A%9F%E8%83%BD%E5%B0%81%E8%A3%85)
 - RecyclerView 快速构建和分页加载
 - 自动本地缓存 (MMKV)
 - 图片加载工具
